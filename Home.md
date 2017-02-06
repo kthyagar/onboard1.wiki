@@ -8,7 +8,7 @@ http://docs.aws.amazon.com/AmazonS3/latest/dev/walkthrough1.html
 
 ### API Gateway, Lambda and Dynamo
 
-http://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https-example-deployment-pkg.html
+http://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https-example.html
 
 ### Stream Processing
 
